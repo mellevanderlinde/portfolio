@@ -176,4 +176,9 @@ export const albums: Album[] = [
     coverId: 'ab67616d0000b27394d08ab63e57b0cae74e8595',
     name: 'Red Hot Chili Peppers - Californication',
   },
+  {
+    albumId: '6YUCc2RiXcEKS9ibuZxjt0?si=Q0UD_cS9S7uw5WwllX15MQ',
+    coverId: 'ab67616d0000aa542fee61bfec596bb6f5447c50',
+    name: 'Stevie Wonder - Songs In The Key Of Life',
+  },
 ]
