@@ -92,11 +92,6 @@ export const albums: Album[] = [
     name: 'Erykah Badu - Baduizm',
   },
   {
-    albumId: '5bUDuXJSMeZTNRi1C3Ny0b?si=myJMaI0ER9KR6n3XFXnUXg',
-    coverId: 'ab67616d0000b27393d15172f9f99db10257401e',
-    name: 'SIM—OJ - Cirkels',
-  },
-  {
     albumId: '5YlBA1tCY0M8DDs75RB2LY?si=vc-TCb0bS_WBEgUecnjgVQ',
     coverId: 'ab67616d0000b273cac9b52107643faf13a7587b',
     name: 'Olivia Dean - Messy',
@@ -107,21 +102,6 @@ export const albums: Album[] = [
     name: 'Toco - Outro Lugar',
   },
   {
-    albumId: '0QKxAVLThjxBdT4R6zf6Ke?si=uKJyhFOGRWWS7669VAPibw',
-    coverId: 'ab67616d0000b2739aa950a88e0dc1d58dcaaa2c',
-    name: 'Champion - Motherboard EP',
-  },
-  {
-    albumId: '0YF8PfcGbsKg5IaFyPnlyY?si=EGPQSxgXR9GES3yd6vZuJA',
-    coverId: 'ab67616d0000b2733d5b8fe604275dfab677bd0d',
-    name: 'Anderson .Paak - Ventura',
-  },
-  {
-    albumId: '4HTVABUq8amDUxBv3zJbX4?si=ZzXh8E3oTyu9KMLwVDS3xA',
-    coverId: 'ab67616d0000b273f6465d4b8cdd34ed4d7853e2',
-    name: 'D\'Angelo - Brown Sugar',
-  },
-  {
     albumId: '5u8ri4s76Ew14IwGOJf5hI?si=faaf85581a6f434a',
     coverId: 'ab67616d0000b273fdab242b02783baa895a5a70',
     name: 'N.E.R.D. - In Search Of...',
@@ -130,11 +110,6 @@ export const albums: Album[] = [
     albumId: '6reTSIf5MoBco62rk8T7Q1?si=xTvIz6X-Q9SXuwtSQXeQpQ',
     coverId: 'ab67616d0000b273d254ca497999ae980a5a38c5',
     name: 'Queen - Hot Space',
-  },
-  {
-    albumId: '7AXixkDgPe0WxaVuwD4qT1?si=lFtlf4vYTrig9vZZE84qXA',
-    coverId: 'ab67616d0000b27320e994fc0903d4a586991a2e',
-    name: 'Sam Gellaitry - VF VOL II',
   },
   {
     albumId: '2A5yzYdLTVTLQaCp4CTKwG?si=c74363e590cb4943',
