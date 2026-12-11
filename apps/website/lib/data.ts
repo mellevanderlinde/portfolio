@@ -181,4 +181,14 @@ export const albums: Album[] = [
     coverId: 'ab67616d0000aa542fee61bfec596bb6f5447c50',
     name: 'Stevie Wonder - Songs In The Key Of Life',
   },
+  {
+    albumId: '1rLLyY5p6HXNl2lKzINWp5?si=M0wxscxhSC604kdf_Nt1Dw',
+    coverId: 'ab67616d0000aa54003f81b1f4246362638e682d',
+    name: 'Florence + The Machine - Lungs',
+  },
+  {
+    albumId: '4hJqOIahWodpSJU6uDgjvN?si=xToi8quVQRGSmDR_COybnQ',
+    coverId: 'ab67616d0000aa5421ebb685af8162c4ed890852',
+    name: 'Dire Straits - Love Over Gold',
+  },
 ]
