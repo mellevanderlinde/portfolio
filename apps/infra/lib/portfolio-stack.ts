@@ -1,7 +1,7 @@
 import type { StackProps } from 'aws-cdk-lib'
 import type { CfnCertificate } from 'aws-cdk-lib/aws-certificatemanager'
 import type { Construct } from 'constructs'
-import { Duration, RemovalPolicy, Stack } from 'aws-cdk-lib'
+import { Aspects, Duration, RemovalPolicy, Stack } from 'aws-cdk-lib'
 import { Certificate, CertificateValidation } from 'aws-cdk-lib/aws-certificatemanager'
 import {
   Distribution,
@@ -22,6 +22,7 @@ import { CloudFrontTarget } from 'aws-cdk-lib/aws-route53-targets'
 import { BlockPublicAccess, Bucket } from 'aws-cdk-lib/aws-s3'
 import { BucketDeployment, Source } from 'aws-cdk-lib/aws-s3-deployment'
 import { NagSuppressions } from 'cdk-nag'
+import { RemovalPolicyDestroyAspect } from './aspects'
 
 export class PortfolioStack extends Stack {
   constructor(scope: Construct, id: string, props?: StackProps) {
@@ -176,5 +177,7 @@ export class PortfolioStack extends Stack {
       ],
       true,
     )
+
+    Aspects.of(this).add(new RemovalPolicyDestroyAspect())
   }
 }

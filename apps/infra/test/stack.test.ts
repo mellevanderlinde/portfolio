@@ -1,7 +1,6 @@
-import { App, Aspects } from 'aws-cdk-lib'
+import { App } from 'aws-cdk-lib'
 import { Template } from 'aws-cdk-lib/assertions'
 import { expect, it } from 'vitest'
-import { RemovalPolicyDestroyAspect } from '../lib/aspects'
 import { PortfolioStack } from '../lib/portfolio-stack'
 
 it('matches with snapshot', () => {
@@ -9,7 +8,6 @@ it('matches with snapshot', () => {
   const stack = new PortfolioStack(app, 'PortfolioStack', {
     env: { account: '012345678912', region: 'us-east-1' },
   })
-  Aspects.of(app).add(new RemovalPolicyDestroyAspect())
   const template = Template.fromStack(stack)
 
   // Remove hashes from snapshot

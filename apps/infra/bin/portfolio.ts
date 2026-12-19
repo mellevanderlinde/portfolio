@@ -1,6 +1,5 @@
 import { App, Aspects } from 'aws-cdk-lib'
 import { AwsSolutionsChecks } from 'cdk-nag'
-import { RemovalPolicyDestroyAspect } from '../lib/aspects'
 import { PortfolioStack } from '../lib/portfolio-stack'
 
 const app = new App()
@@ -12,5 +11,4 @@ new PortfolioStack(app, 'PortfolioStack', {
   },
 })
 
-Aspects.of(app).add(new RemovalPolicyDestroyAspect())
 Aspects.of(app).add(new AwsSolutionsChecks())
