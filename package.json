@@ -7,7 +7,7 @@
   },
   "devDependencies": {
     "@ml/eslint-config": "github:mellevanderlinde/eslint-config#v1.8.0",
-    "eslint": "^10.8.0",
-    "nx": "^23.1.1"
+    "eslint": "^10.17.0",
+    "nx": "^24.1.1"
   }
 }
