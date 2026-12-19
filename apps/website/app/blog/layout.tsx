@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: 'Blog',
 }
 
+// eslint-disable-next-line ts/naming-convention
 export default function BlogPostLayout(props: PropsWithChildren): ReactNode {
   return (
     <>

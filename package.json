@@ -6,7 +6,7 @@
     "dev": "nx run website:dev"
   },
   "devDependencies": {
-    "@ml/eslint-config": "github:mellevanderlinde/eslint-config#v1.7.0",
+    "@ml/eslint-config": "github:mellevanderlinde/eslint-config#v1.8.0",
     "eslint": "^10.8.0",
     "nx": "^23.1.1"
   }

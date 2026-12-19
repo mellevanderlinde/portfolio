@@ -5,6 +5,7 @@ type LinkProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
   href: string
 }
 
+// eslint-disable-next-line ts/naming-convention
 export function UnderlinedLink({ children, ...props }: LinkProps): ReactNode {
   if (props.href.startsWith('http')) {
     props.target = '_blank'

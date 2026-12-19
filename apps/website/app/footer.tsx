@@ -25,6 +25,7 @@ const themes = [
   },
 ]
 
+// eslint-disable-next-line ts/naming-convention
 function ThemeSwitch(): ReactNode {
   const [mounted, setMounted] = useState(false)
   const { setTheme, theme } = useTheme()
@@ -68,6 +69,7 @@ function ThemeSwitch(): ReactNode {
   )
 }
 
+// eslint-disable-next-line ts/naming-convention
 export function Footer(): ReactNode {
   return (
     <footer className="mt-24 border-t border-zinc-100 px-0 py-4 dark:border-zinc-800">

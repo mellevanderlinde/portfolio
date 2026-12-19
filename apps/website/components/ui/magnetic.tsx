@@ -5,8 +5,6 @@ import type { ReactNode } from 'react'
 import { motion, useMotionValue, useSpring } from 'motion/react'
 import React, { useEffect, useRef, useState } from 'react'
 
-const SPRING_CONFIG = { damping: 4.1, mass: 0.2, stiffness: 26.7 }
-
 export interface MagneticProps {
   children: ReactNode
   intensity?: number
@@ -15,12 +13,13 @@ export interface MagneticProps {
   springOptions?: SpringOptions
 }
 
+// eslint-disable-next-line ts/naming-convention
 export function Magnetic({
   actionArea = 'self',
   children,
   intensity = 0.6,
   range = 100,
-  springOptions = SPRING_CONFIG,
+  springOptions = { damping: 4.1, mass: 0.2, stiffness: 26.7 },
 }: MagneticProps): ReactNode {
   const [isHovered, setIsHovered] = useState(false)
   const ref = useRef<HTMLDivElement>(null)

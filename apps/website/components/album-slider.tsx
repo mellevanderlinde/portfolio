@@ -7,6 +7,7 @@ import { UnderlinedLink } from '@/components/underlined-link'
 import { transition, variantsContainer, variantsSection } from '@/lib/constants'
 import { albums } from '@/lib/data'
 
+// eslint-disable-next-line ts/naming-convention
 function InfiniteAlbumSlider(): ReactNode {
   return (
     <InfiniteSlider speedOnHover={20} gap={24} className="mt-8">
@@ -29,6 +30,7 @@ function InfiniteAlbumSlider(): ReactNode {
   )
 }
 
+// eslint-disable-next-line ts/naming-convention
 export function AlbumSlider(): ReactNode {
   return (
     <motion.main

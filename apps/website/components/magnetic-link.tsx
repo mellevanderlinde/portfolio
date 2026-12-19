@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { Magnetic } from '@/components/ui/magnetic'
 
+// eslint-disable-next-line ts/naming-convention
 export function MagneticLink({
   children,
   link,

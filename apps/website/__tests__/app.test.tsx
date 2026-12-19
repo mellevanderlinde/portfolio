@@ -19,10 +19,13 @@ it('matches home', () => {
 it('matches root layout', () => {
   // Mock
   vi.mock('next/font/google', () => ({
+    // eslint-disable-next-line ts/naming-convention
     Geist: (): { className: string, variable: string } => ({
       className: 'geist',
       variable: 'geist',
     }),
+
+    // eslint-disable-next-line ts/naming-convention
     Geist_Mono: (): { className: string, variable: string } => ({
       className: 'geist-mono',
       variable: 'geist-mono',

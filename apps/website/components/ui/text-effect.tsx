@@ -96,6 +96,7 @@ const presetVariants: Record<
   },
 }
 
+// eslint-disable-next-line ts/naming-convention
 const AnimationComponent: React.FC<{
   segment: string
   variants: Variants
@@ -165,6 +166,7 @@ function createVariantsWithTransition(baseVariants: Variants, transition?: Trans
     return baseVariants
   }
 
+  // eslint-disable-next-line ts/naming-convention
   const { exit: _, ...mainTransition } = transition
 
   return {
@@ -191,6 +193,7 @@ function createVariantsWithTransition(baseVariants: Variants, transition?: Trans
   }
 }
 
+// eslint-disable-next-line ts/naming-convention
 export function TextEffect({
   as = 'p',
   children,
@@ -210,6 +213,7 @@ export function TextEffect({
   variants,
 }: TextEffectProps): ReactNode {
   const segments = splitText(children, per)
+  // eslint-disable-next-line ts/naming-convention
   const MotionTag = motion[as as keyof typeof motion] as typeof motion.div
 
   const baseVariants = presetVariants[preset]

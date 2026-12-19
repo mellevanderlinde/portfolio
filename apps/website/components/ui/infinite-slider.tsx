@@ -16,6 +16,7 @@ interface InfiniteSliderProps {
   className?: string
 }
 
+// eslint-disable-next-line ts/naming-convention
 export function InfiniteSlider({
   children,
   className,

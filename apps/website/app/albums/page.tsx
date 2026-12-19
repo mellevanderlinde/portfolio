@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: 'Albums',
 }
 
+// eslint-disable-next-line ts/naming-convention
 export default function Albums(): ReactNode {
   return <AlbumSlider />
 }

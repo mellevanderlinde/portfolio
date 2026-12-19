@@ -4,8 +4,8 @@ import type { Construct } from 'constructs'
 import { Duration, RemovalPolicy, Stack } from 'aws-cdk-lib'
 import { Certificate, CertificateValidation } from 'aws-cdk-lib/aws-certificatemanager'
 import {
-  Function as CloudFrontFunction,
   Distribution,
+  Function,
   FunctionCode,
   FunctionEventType,
   FunctionRuntime,
@@ -57,7 +57,7 @@ export class PortfolioStack extends Stack {
     const cfnCertificate = certificate.node.defaultChild as CfnCertificate
     cfnCertificate.subjectAlternativeNames = [domainName, wwwDomainName]
 
-    const function_ = new CloudFrontFunction(this, 'Function', {
+    const fn = new Function(this, 'Function', {
       code: FunctionCode.fromFile({ filePath: 'dist/src/index.js' }),
       comment: 'Add index.html to URI (required for Next.js)',
       functionName: domainName.replace('.', '-'),
@@ -70,7 +70,7 @@ export class PortfolioStack extends Stack {
         functionAssociations: [
           {
             eventType: FunctionEventType.VIEWER_REQUEST,
-            function: function_,
+            function: fn,
           },
         ],
         origin: S3BucketOrigin.withOriginAccessControl(bucket),

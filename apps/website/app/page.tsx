@@ -14,6 +14,7 @@ import {
   projects,
 } from '../lib/data'
 
+// eslint-disable-next-line ts/naming-convention
 export default function Personal(): ReactNode {
   return (
     <motion.main

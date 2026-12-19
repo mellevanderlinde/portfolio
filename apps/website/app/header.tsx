@@ -3,6 +3,7 @@ import type { ReactNode } from 'react'
 import Link from 'next/link'
 import { TextEffect } from '@/components/ui/text-effect'
 
+// eslint-disable-next-line ts/naming-convention
 export function Header(): ReactNode {
   return (
     <header className="mb-8 flex items-center justify-between">

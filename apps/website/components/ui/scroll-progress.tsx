@@ -17,6 +17,7 @@ const defaultSpringOptions: SpringOptions = {
   stiffness: 200,
 }
 
+// eslint-disable-next-line ts/naming-convention
 export function ScrollProgress({
   className,
   containerRef,

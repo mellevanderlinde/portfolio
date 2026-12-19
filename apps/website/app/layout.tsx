@@ -26,6 +26,7 @@ const geistMono = Geist_Mono({
   variable: '--font-geist-mono',
 })
 
+// eslint-disable-next-line ts/naming-convention
 export default function RootLayout(props: PropsWithChildren): ReactNode {
   return (
     <html lang="en" suppressHydrationWarning>

@@ -22,6 +22,7 @@ interface AnimatedBackgroundProps {
   enableHover?: boolean
 }
 
+// eslint-disable-next-line ts/naming-convention
 export function AnimatedBackground({
   children,
   className,

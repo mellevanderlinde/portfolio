@@ -21,6 +21,7 @@ interface TextLoopProps {
 
 const defaultTransition: Transition = { duration: 0.3 }
 
+// eslint-disable-next-line ts/naming-convention
 export function TextLoop({
   children,
   className,
