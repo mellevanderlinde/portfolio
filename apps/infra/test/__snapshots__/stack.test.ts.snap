@@ -10,6 +10,9 @@ exports[`matches with snapshot 1`] = `
       "aws-cn": {
         "zoneId": "Z3RFFRIM2A3IF5",
       },
+      "aws-eusc": {
+        "zoneId": "Z02010231DDS20FNRTLEC",
+      },
     },
   },
   "Parameters": {
@@ -348,6 +351,9 @@ exports[`matches with snapshot 1`] = `
         },
       },
       "Properties": {
+        "Architectures": [
+          "arm64",
+        ],
         "Code": {
           "S3Bucket": "cdk-hnb659fds-assets-012345678912-us-east-1",
           "S3Key": "removed-hash",
