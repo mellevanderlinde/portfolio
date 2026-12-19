@@ -37,8 +37,8 @@ importers:
         specifier: ^2.1151.0
         version: 2.1151.0
       cdk-nag:
-        specifier: ^2.38.2
-        version: 2.38.2(aws-cdk-lib@2.279.0(constructs@10.8.1))(constructs@10.8.1)
+        specifier: ^3.1.0
+        version: 3.1.0(aws-cdk-lib@2.279.0(constructs@10.8.1))(constructs@10.8.1)
       ts-node:
         specifier: ^10.9.2
         version: 10.9.2(@types/node@26.6.12)(typescript@6.0.3)
@@ -1911,11 +1911,11 @@ packages:
   ccount@2.0.1:
     resolution: {integrity: sha512-eyrF0jiFpY+3drT6383f1qhkbGsLSifNAjA61IUjZjmLCWjItY6LB9ft9YhoDgwfmclB2zhu51Lc7+95b8NRAg==}
 
-  cdk-nag@2.38.2:
-    resolution: {integrity: sha512-Ddim1r8IwAPQn95KB2owbHoU4YHveHg4PfM+k7TdcANqfVmoHem6cTFMpcIuoDM16BkQQ+xshxYxZgcAoeVKGw==}
+  cdk-nag@3.1.0:
+    resolution: {integrity: sha512-0zEd3MmIJDEmQ4u9uXBNkjvPrVv7cfDwSQKFcOQXUC03Zx5T/LX+azKufE/L0VQfrKfbqu9dpwfD8BSpNuMJhQ==}
     engines: {node: '>= 18.12.0'}
     peerDependencies:
-      aws-cdk-lib: ^2.176.0
+      aws-cdk-lib: ^2.257.0
       constructs: ^10.5.1
 
   chai@5.2.0:
@@ -4812,7 +4812,7 @@ snapshots:
   '@jridgewell/trace-mapping@0.3.31':
     dependencies:
       '@jridgewell/resolve-uri': 3.1.2
-      '@jridgewell/sourcemap-codec': 1.5.5
+      '@jridgewell/sourcemap-codec': 1.6.0
 
   '@jridgewell/trace-mapping@0.3.9':
     dependencies:
@@ -5687,7 +5687,7 @@ snapshots:
 
   ccount@2.0.1: {}
 
-  cdk-nag@2.38.2(aws-cdk-lib@2.279.0(constructs@10.8.1))(constructs@10.8.1):
+  cdk-nag@3.1.0(aws-cdk-lib@2.279.0(constructs@10.8.1))(constructs@10.8.1):
     dependencies:
       aws-cdk-lib: 2.279.0(constructs@10.8.1)
       constructs: 10.8.1
@@ -6377,9 +6377,9 @@ snapshots:
     optionalDependencies:
       picomatch: 4.0.3
 
-  fdir@6.5.0(picomatch@4.0.5):
+  fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
-      picomatch: 4.0.5
+      picomatch: 4.0.7
 
   figures@3.2.0:
     dependencies:
@@ -6797,7 +6797,7 @@ snapshots:
 
   magic-string@0.30.21:
     dependencies:
-      '@jridgewell/sourcemap-codec': 1.5.5
+      '@jridgewell/sourcemap-codec': 1.6.0
 
   magic-string@1.5.1:
     dependencies:
@@ -8042,8 +8042,8 @@ snapshots:
 
   tinyglobby@0.2.17:
     dependencies:
-      fdir: 6.5.0(picomatch@4.0.5)
-      picomatch: 4.0.5
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
 
   tinypool@1.1.1: {}
 
@@ -8087,7 +8087,7 @@ snapshots:
 
   ts-declaration-location@1.0.7(typescript@6.0.3):
     dependencies:
-      picomatch: 4.0.5
+      picomatch: 4.0.7
       typescript: 6.0.3
     optional: true
 
@@ -8275,8 +8275,8 @@ snapshots:
   vite@7.3.1(@types/node@24.1.0)(jiti@2.4.2)(lightningcss@1.30.1)(yaml@2.9.0):
     dependencies:
       esbuild: 0.27.7
-      fdir: 6.5.0(picomatch@4.0.5)
-      picomatch: 4.0.5
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
       postcss: 8.5.25
       rollup: 4.62.4
       tinyglobby: 0.2.17
@@ -8290,8 +8290,8 @@ snapshots:
   vite@7.3.1(@types/node@26.6.12)(jiti@2.4.2)(lightningcss@1.30.1)(yaml@2.9.0):
     dependencies:
       esbuild: 0.27.7
-      fdir: 6.5.0(picomatch@4.0.5)
-      picomatch: 4.0.5
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
       postcss: 8.5.25
       rollup: 4.62.4
       tinyglobby: 0.2.17

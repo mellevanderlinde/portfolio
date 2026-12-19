@@ -1,4 +1,4 @@
-import { App, Aspects } from 'aws-cdk-lib'
+import { App, Validations } from 'aws-cdk-lib'
 import { AwsSolutionsChecks } from 'cdk-nag'
 import { PortfolioStack } from '../lib/portfolio-stack'
 
@@ -11,4 +11,4 @@ new PortfolioStack(app, 'PortfolioStack', {
   },
 })
 
-Aspects.of(app).add(new AwsSolutionsChecks())
+Validations.of(app).addPlugins(new AwsSolutionsChecks(app))

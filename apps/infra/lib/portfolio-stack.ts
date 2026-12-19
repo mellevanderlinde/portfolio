@@ -1,7 +1,7 @@
 import type { StackProps } from 'aws-cdk-lib'
 import type { CfnCertificate } from 'aws-cdk-lib/aws-certificatemanager'
 import type { Construct } from 'constructs'
-import { Aspects, Duration, RemovalPolicy, Stack } from 'aws-cdk-lib'
+import { Aspects, Duration, RemovalPolicy, Stack, Validations } from 'aws-cdk-lib'
 import { Certificate, CertificateValidation } from 'aws-cdk-lib/aws-certificatemanager'
 import {
   Distribution,
@@ -21,7 +21,6 @@ import { AaaaRecord, ARecord, HostedZone, RecordTarget, TxtRecord } from 'aws-cd
 import { CloudFrontTarget } from 'aws-cdk-lib/aws-route53-targets'
 import { BlockPublicAccess, Bucket } from 'aws-cdk-lib/aws-s3'
 import { BucketDeployment, Source } from 'aws-cdk-lib/aws-s3-deployment'
-import { NagSuppressions } from 'cdk-nag'
 import { RemovalPolicyDestroyAspect } from './aspects'
 
 export class PortfolioStack extends Stack {
@@ -40,12 +39,10 @@ export class PortfolioStack extends Stack {
       removalPolicy: RemovalPolicy.DESTROY,
     })
 
-    NagSuppressions.addResourceSuppressions(bucket, [
-      {
-        id: 'AwsSolutions-S1',
-        reason: 'Server access logging is not required',
-      },
-    ])
+    Validations.of(bucket).acknowledge({
+      id: 'AwsSolutions-S1',
+      reason: 'Server access logging is not required',
+    })
 
     const certificate = new Certificate(this, 'Certificate', {
       certificateName: domainName,
@@ -94,7 +91,7 @@ export class PortfolioStack extends Stack {
       priceClass: PriceClass.PRICE_CLASS_100,
     })
 
-    NagSuppressions.addResourceSuppressions(distribution, [
+    Validations.of(distribution).acknowledge(
       {
         id: 'AwsSolutions-CFR2',
         reason: 'AWS WAF is not required',
@@ -103,7 +100,7 @@ export class PortfolioStack extends Stack {
         id: 'AwsSolutions-CFR3',
         reason: 'Access logging is not required',
       },
-    ])
+    )
 
     const target = RecordTarget.fromAlias(new CloudFrontTarget(distribution))
 
@@ -152,30 +149,20 @@ export class PortfolioStack extends Stack {
       sources: [Source.asset('../website/out')],
     })
 
-    NagSuppressions.addResourceSuppressionsByPath(
-      this,
-      '/PortfolioStack/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C2048MiB/Resource',
-      [
-        {
-          id: 'AwsSolutions-L1',
-          reason: 'This Lambda is managed by CDK',
-        },
-      ],
-    )
+    Validations.of(this.node.findChild('Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C2048MiB')).acknowledge({
+      id: 'AwsSolutions-L1',
+      reason: 'This Lambda is managed by CDK',
+    })
 
-    NagSuppressions.addResourceSuppressions(
-      bucketDeployment.handlerRole,
-      [
-        {
-          id: 'AwsSolutions-IAM5',
-          reason: 'Full S3 access is required',
-        },
-        {
-          id: 'AwsSolutions-IAM4',
-          reason: 'Write access to CloudWatch is allowed',
-        },
-      ],
-      true,
+    Validations.of(bucketDeployment.handlerRole).acknowledge(
+      {
+        id: 'AwsSolutions-IAM5',
+        reason: 'Full S3 access is required',
+      },
+      {
+        id: 'AwsSolutions-IAM4',
+        reason: 'Write access to CloudWatch is allowed',
+      },
     )
 
     Aspects.of(this).add(new RemovalPolicyDestroyAspect())
